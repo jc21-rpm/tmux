@@ -1,7 +1,7 @@
 %global _hardened_build 1
 
 Name:           tmux
-Version:        3.8a
+Version:        3.8b
 Release:        1%{?dist}
 Summary:        A terminal multiplexer
 
@@ -65,6 +65,9 @@ fi
 %{_datadir}/bash-completion/completions/tmux
 
 %changelog
+* Wed Dec 30 2026 Jamie Curnow <jc@jc21.com> - 3.8b-1
+- v3.8b
+
 * Thu Dec 10 2026 Jamie Curnow <jc@jc21.com> - 3.8a-1
 - v3.8a
 
